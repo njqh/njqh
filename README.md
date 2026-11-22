@@ -1,6 +1,6 @@
 <p align="center"><img src="https://file.garden/ZnTTvwEIPj2gHUbn/Untitled306_20261121191243.png" width="40%"> </p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=njqh&color=3E0043&label=✧⠀.⠀arrows⠀✧"> </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=njqh&color=671D09&label=✧⠀.⠀arrows⠀✧"> </p>
 
 <p align="center"> thanks! </p>
 
